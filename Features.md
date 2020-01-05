@@ -1,5 +1,5 @@
 Engine stop switch to OFF?
-- **Drive DISABLE**
+- **Drive DISABLED**
 - **Main contactor OPEN**
 - **System STANDBY**
 
