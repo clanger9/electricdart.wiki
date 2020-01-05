@@ -1,13 +1,13 @@
-Engine stop switch to OFF?
+Engine stop switch OFF?
 - **Drive DISABLED**
 - **Main contactor OPEN**
 - **System STANDBY**
 
-Engine stop switch to ON?
+Engine stop switch ON?
 - **Main contactor CLOSE**
 - **System STANDBY**
 
-Gear selector to NEUTRAL?
+Gear selector NEUTRAL?
 - **Drive DISABLED**
 
 Stand DOWN?
@@ -19,14 +19,14 @@ Stand DOWN?
 Stand UP?
 - **Stand warning light OFF**
 
-Gear selector to DRIVE?
+Gear selector DRIVE?
 - System READY?
 - Throttle 0?
 - Brake ON?
 - Stand UP?
 - **Drive ENABLED**
 
-Ignition to OFF?
+Ignition OFF?
 - **Drive DISABLED**
 - **System STANDBY**
 
