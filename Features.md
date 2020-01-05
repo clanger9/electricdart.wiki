@@ -1,46 +1,62 @@
-Engine stop switch to OFF
-> Disable drive motor
-> Open 400V contactor
-> System to STANDBY
+Engine stop switch to OFF?
+- **Drive DISABLE**
+- **Main contactor OPEN**
+- **System STANDBY**
 
-Engine stop switch to ON
-> Close 400V contactor
-> System to STANDBY
+Engine stop switch to ON?
+- **Main contactor CLOSE**
+- **System STANDBY**
 
-Gear selector to NEUTRAL
-> Disable drive motor
-> Neutral light ON
+Gear selector to NEUTRAL?
+- **Drive DISABLED**
 
-Stand DOWN
-> Disable drive motor
-> Stand warning light ON
+Stand DOWN?
+- **Stand warning light ON**
+- Wait 5 seconds
+- **Drive DISABLED** 
+- **System to ON**
 
-Stand UP
-> Stand warning light OFF
+Stand UP?
+- **Stand warning light OFF**
 
-Gear selector to DRIVE
-- Throttle is 0
-- Brake is ON
-- Stand is UP
-- System is READY
-> Neutral light OFF
-> Enable drive motor
+Gear selector to DRIVE?
+- System READY?
+- Throttle 0?
+- Brake ON?
+- Stand UP?
+- **Drive ENABLED**
 
-Ignition to OFF
-> Disable drive motor
-> System to STANDBY
+Ignition to OFF?
+- **Drive DISABLED**
+- **System STANDBY**
 
-Ignition to ON
-- System is in STANDBY
-> System to ON
+Ignition ON?
+- System STANDBY?
+- **System ON**
 
-Starter switch pressed
-- Ignition is ON
-- Throttle is 0
-- Brake is ON
-- Stand is UP
-> System to READY 
+Starter ON?
+- System ON?
+- Throttle 0?
+- Brake ON?
+- Stand UP?
+- **System READY** 
 
+Drive DISABLED?
+- **Neutral light ON**
+- **Drive light OFF**
+- **Throttle position > NULL**
 
+Drive ENABLED?
+- **Neutral light OFF**
+- **Drive light ON**
+- **Throttle position > motor**
+
+System STANDBY?
+- **Drive DISABLED**
+- **Display OFF**
+
+System ON?
+- **Drive DISABLED**
+- **Display ON**
 
 
