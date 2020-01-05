@@ -1,1 +1,1 @@
-# [Control loop features](./features)
+[Control loop features](./features)
